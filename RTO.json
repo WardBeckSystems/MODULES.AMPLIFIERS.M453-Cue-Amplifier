@@ -87,7 +87,7 @@
   }
  ],
  "sources": [
-  "Engineering/RTO-144/M453/M453.rto144.json"
+  "WBSps.ca/Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M453-Cue-Amplifier/PINOUTS/M453.rto144.json"
  ],
  "pins": [
   {
@@ -164,6 +164,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M453/M453.rto144.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M453-Cue-Amplifier/PINOUTS/M453.rto144.json"
  }
 }
