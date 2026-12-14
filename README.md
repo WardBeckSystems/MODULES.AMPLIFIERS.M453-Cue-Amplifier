@@ -16,6 +16,8 @@ Ward-Beck Systems M453, 1974|7. Wiki page: [M453 on WBSps.ca](https://wardbecksy
 
 **On the WBSps forum (2006|39 - 2014|47):** [4 topics](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [1 listing](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 ## Circuit description
 
 From [1976 - M453 - vint P5.jpg](MANUALS/1976%20-%20M453%20-%20vint%20P5.jpg) page 1 (read by OCR; check against the pages). As data: [`CircuitDescription.json`](CircuitDescription.json).
